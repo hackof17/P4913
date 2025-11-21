@@ -4,12 +4,12 @@
 int main()
 {
     int n, l, r, k;
-    int depth, temp=0;
+    int depth=0, temp=0;
     scanf("%d", &n);
     int *data = (int*)malloc(sizeof(int)*(n+1));
     int *leafs = (int*)malloc(sizeof(int)*(n+1));
-    memset(data, 0, sizeof(data));
-    memset(leafs, 0, sizeof(leafs));
+    memset(data, 0, sizeof(int)*(n+1));
+    memset(leafs, 0, sizeof(int)*(n+1));
     for (int i=1; i<=n; i++){
         scanf("%d %d", &l, &r);
         if (!(l+r)){
