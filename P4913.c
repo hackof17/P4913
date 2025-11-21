@@ -1,15 +1,15 @@
 #include <stdio.h>
 #include <string.h>
-#define N 1000001
-int data[N];
-int leafs[N];
+#include <stdlib.h>
 int main()
 {
     int n, l, r, k;
     int depth, temp=0;
     scanf("%d", &n);
-    memset(data, 0, sizeof(int)*(n+1));
-    memset(leafs, 0, sizeof(int)*(n+1));
+    int *data = (int*)malloc(sizeof(int)*(n+1));
+    int *leafs = (int*)malloc(sizeof(int)*(n+1));
+    memset(data, 0, sizeof(data));
+    memset(leafs, 0, sizeof(leafs));
     for (int i=1; i<=n; i++){
         scanf("%d %d", &l, &r);
         if (!(l+r)){
